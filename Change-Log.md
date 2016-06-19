@@ -47,5 +47,4 @@ Since in this version LLVM the root is a completely private member of CallGraph,
   //
   CallGraphNode *getRoot()             { return Root; }
   const CallGraphNode *getRoot() const { return Root; }
-};
 ```
